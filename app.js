@@ -11,7 +11,12 @@ function teamStats(group){
     by[m.a].played++;by[m.b].played++;
     by[m.a].setsFor+=m.score[0];by[m.a].setsAgainst+=m.score[1];
     by[m.b].setsFor+=m.score[1];by[m.b].setsAgainst+=m.score[0];
-    by[r===1?m.a:m.b].points += (Math.max(...m.score)===2 && Math.min(...m.score)===0)?2:1;
+    if (Math.min(...m.score) === 0) {
+      by[r===1?m.a:m.b].points += 3;
+    } else {
+      by[r===1?m.a:m.b].points += 2;
+      by[r===1?m.b:m.a].points += 1;
+    }
   }
   return teams.sort((a,b)=>b.points-a.points || (b.setsFor-b.setsAgainst)-(a.setsFor-a.setsAgainst) || b.setsFor-a.setsFor || a.team.localeCompare(b.team));
 }
