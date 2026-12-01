@@ -25,6 +25,90 @@ body {
     font-family: 'DM Sans', sans-serif
 }
 
+.text-normal {
+    font-weight: normal;
+    font-style: normal;
+}
+
+.rosu {
+    color: red;
+}
+
+.red {
+    color: red;
+    font-weight: bold;
+    font-style: bold;
+}
+
+.titlu {
+    text-align: center;
+    font-size: 50px;
+}
+
+.tabel {
+    font-size: 20px;
+    margin-left: 30px;
+    width: 30%;
+}
+
+table {
+    font-family: Manrope;
+    font-size: 30px;
+    width: 65%;
+    margin-left: 25%;
+    margin-right: auto;
+}
+
+.lista-bold {
+    font-family: Manrope;
+    list-style-type: upper-roman;
+    padding-left: 5%;
+    padding-right: 2%;
+    font-size: 30px;
+    line-height: 1.6;
+    font-weight: bold;
+    font-style: bold;
+}
+
+.lista-numere {
+    font-family: Manrope;
+    list-style-type: decimal;
+    font-size: 20px;
+    font-weight: normal;
+    font-style: normal;
+}
+
+.lista-alfabet {
+    font-family: Manrope;
+    font-weight: normal;
+    font-style: normal;
+    list-style-type: lower-alpha;
+}
+
+.lista-bold li {
+    padding-left: 1%;
+}
+
+.lista-numere li {
+    padding-left: 1%;
+}
+
+.lista-alfabet li {
+    padding-left: 1%;
+}
+
+a,
+span,
+p,
+pre {
+    font-family: Manrope;
+}
+
+b {
+    font-weight: bold;
+    font-style: bold;
+}
+
 .top {
     background-image: url('volley2.png');
     background-repeat: no-repeat;
@@ -103,6 +187,7 @@ body {
 }
 
 .nav-btn {
+    cursor: pointer;
     border: 0;
     background: var(--ink);
     color: #fff;
@@ -599,6 +684,7 @@ footer p {
 }
 
 .instagram {
+    font-family: Manrope;
     color: #111214;
     text-decoration: none;
 }
@@ -606,7 +692,26 @@ footer p {
 .instagram:hover {
     text-decoration: underline;
 }
+
 @media(max-width:900px) {
+    .lista-bold {
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+
+    .tabel {
+        font-size: 20px;
+        margin-left: 30px;
+        width: 90%;
+    }
+
+    table {
+        font-size: 20px;
+        width: 90%;
+        margin-left: 15%;
+        margin-right: auto;
+    }
+
     .nav nav {
         display: none
     }
@@ -681,6 +786,23 @@ footer p {
 }
 
 @media(max-width:560px) {
+    .lista-bold {
+        padding-left: 20%;
+        padding-right: 5%;
+    }
+    .tabel {
+        font-size: 20px;
+        margin-left: 5px;
+        width: 100%;
+    }
+
+    table {
+        font-size: 20px;
+        width: 90%;
+        margin-left: 10%;
+        margin-right: auto;
+    }
+
     .match-grid {
         grid-template-columns: 1fr
     }
