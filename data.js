@@ -25,14 +25,14 @@ const TOURNAMENT = {
     {name:'Matchday 1', matches:[
       {group:'A', a:'12 “A”', b:'10 “A”', score:null, date:'18.01.2027'},
       {group:'A', a:'9 “B”', b:'11 "B"', score:null, date:'21.01.2027'},
-      {group:'B', a:'11 “A”', b:'10 “B”', score:null, date:'25.01.2027'},
-      {group:'B', a:'9 “A”', b:'9 “C”', score:null, date:'28.01.2027'}
+      {group:'B', a:'9 “A”', b:'9 “C”', score:null, date:'25.01.2027'},
+      {group:'B', a:'11 “A”', b:'10 “B”', score:null, date:'28.01.2027'}
     ]},
     {name:'Matchday 2', matches:[
       {group:'A', a:'12 “A”', b:'9 “B”', score:null, date:'01.02.2027'},
       {group:'A', a:'10 “A”', b:'11 "B"', score:null, date:'04.02.2027'},
-      {group:'B', a:'11 “A”', b:'9 “A”', score:null, date:'08.02.2027'},
-      {group:'B', a:'10 “B”', b:'9 “C”', score:null, date:'11.02.2027'}
+      {group:'B', a:'10 “B”', b:'9 “C”', score:null, date:'08.02.2027'},
+      {group:'B', a:'11 “A”', b:'9 “A”', score:null, date:'11.02.2027'}
     ]},
     {name:'Matchday 3', matches:[
       {group:'A', a:'12 “A”', b:'11 "B"', score:null, date:'15.02.2027'},
