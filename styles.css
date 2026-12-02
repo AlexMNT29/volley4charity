@@ -30,16 +30,6 @@ body {
     font-style: normal;
 }
 
-.rosu {
-    color: red;
-}
-
-.red {
-    color: red;
-    font-weight: bold;
-    font-style: bold;
-}
-
 .titlu {
     text-align: center;
     font-size: 50px;
@@ -790,6 +780,7 @@ footer p {
         padding-left: 20%;
         padding-right: 5%;
     }
+
     .tabel {
         font-size: 20px;
         margin-left: 5px;
